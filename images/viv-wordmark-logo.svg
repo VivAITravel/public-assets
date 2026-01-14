@@ -1,0 +1,18 @@
+<svg width="112" height="103" viewBox="0 0 112 103" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- VIV Wordmark Logo - Based on Figma node 3-8558 -->
+  <!-- V swoosh (dark green) -->
+  <path d="M0 8C0 3.58172 3.58172 0 8 0H33.5C36.5 0 39 1 41 3L56 50L59 42C60.5 38 63 36 67 36H67.5C71.5 36 74.5 38.5 75.5 42L75.5 42.5L54 103C52 100 49 98 45 98H44.5C40.5 98 37.5 100 35.5 103L0 8Z" fill="#364637"/>
+  
+  <!-- i letter (light green) -->
+  <g transform="translate(72, 36)">
+    <!-- i dot -->
+    <rect x="0" y="0" width="12" height="12" rx="2" fill="#8BA889"/>
+    <!-- i stem -->
+    <rect x="0" y="18" width="12" height="49" rx="2" fill="#8BA889"/>
+  </g>
+  
+  <!-- v letter (light green) -->
+  <g transform="translate(88, 36)">
+    <path d="M0 0H10C12.5 0 14.5 1.5 15.5 4L24 49L32.5 4C33.5 1.5 35.5 0 38 0H48L32 67H16L0 0Z" fill="#8BA889"/>
+  </g>
+</svg>
